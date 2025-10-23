@@ -1,0 +1,6 @@
+﻿  源.cpp
+  test1.cpp
+C:\Users\LENOVO\考核题题号\源.cpp(34,38): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\LENOVO\考核题题号\源.cpp(40,40): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码...
+  考核题题号.vcxproj -> C:\Users\LENOVO\考核题题号\x64\Debug\考核题题号.exe
